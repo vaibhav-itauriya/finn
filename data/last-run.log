@@ -1,9 +1,11 @@
 screener: 18/18
 prices: 18/18
-filings: 188 (160 placed by rules)
-[5s] results: 10 filings
-[8s] second opinion: 34 filings
-[12s] management: 6 filings
-[12s] enrichment done
-done in 12s · 188 filings · rules 160 · llm calls 1 (cache hits 59) · tokens 1310/60 · ~$0.0002 · models {"gemini-3.5-flash-lite":1}
-telegram owner: sent 0
+filings: 173 (148 placed by rules)
+[6s] results: 7 filings
+[10s] second opinion: 30 filings
+[14s] management: 6 filings
+[15s] enrichment done
+done in 15s · 173 filings · rules 148 · llm calls 1 (cache hits 52) · tokens 736/57 · ~$0.0001 · models {"gemini-3.5-flash-lite":1}
+telegram owner: sent 1
+errors (1):
+  bse KPITTECH: HTTP 400 for https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&strPrevDate=20261030&strScrip=542651&strSearch=P&strToDate=20261129&strType=C&subcategory=-1
