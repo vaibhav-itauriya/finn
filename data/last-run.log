@@ -3,7 +3,7 @@ prices: 18/18
 filings: 151 (129 placed by rules)
 [6s] results: 3 filings
 [7s] second opinion: 30 filings
-[11s] management: 7 filings
-[14s] enrichment done
-done in 14s · 151 filings · rules 129 · llm calls 2 (cache hits 45) · tokens 2453/216 · ~$0.0003 · models {"gemini-3.5-flash-lite":2}
-telegram owner: sent 1
+[9s] management: 7 filings
+[9s] enrichment done
+done in 9s · 151 filings · rules 129 · llm calls 0 (cache hits 47) · tokens 0/0 · ~$0 · models {}
+telegram owner: sent 0
