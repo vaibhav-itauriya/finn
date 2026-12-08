@@ -1,9 +1,10 @@
 screener: 18/18
 prices: 18/18
-filings: 144 (120 placed by rules)
-[5s] results: 2 filings
-[9s] second opinion: 30 filings
-[12s] management: 7 filings
-[13s] enrichment done
-done in 13s · 144 filings · rules 120 · llm calls 0 (cache hits 46) · tokens 0/0 · ~$0 · models {}
+filings: 145 (121 placed by rules)
+[6s] results: 2 filings
+[6s] second opinion: 31 filings
+gemini-3.5-flash-lite: 503, waiting 4s
+[20s] management: 7 filings
+[21s] enrichment done
+done in 21s · 145 filings · rules 121 · llm calls 1 (cache hits 46) · tokens 1297/59 · ~$0.0002 · models {"gemini-3.5-flash-lite":1}
 telegram owner: sent 1
