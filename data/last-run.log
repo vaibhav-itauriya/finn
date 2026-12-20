@@ -1,11 +1,11 @@
 screener: 17/18
 prices: 18/18
-filings: 166 (133 placed by rules)
+filings: 161 (128 placed by rules)
 [8s] results: 0 filings
 [8s] second opinion: 36 filings
-[15s] management: 7 filings
-[28s] enrichment done
-done in 28s · 166 filings · rules 133 · llm calls 0 (cache hits 45) · tokens 0/0 · ~$0 · models {}
+[9s] management: 7 filings
+[22s] enrichment done
+done in 22s · 161 filings · rules 128 · llm calls 0 (cache hits 45) · tokens 0/0 · ~$0 · models {}
 telegram owner: sent 0
 errors (1):
-  screener TCS: fetch failed
+  screener HDFCBANK: fetch failed
