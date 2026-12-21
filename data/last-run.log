@@ -1,11 +1,9 @@
-screener: 17/18
+screener: 18/18
 prices: 18/18
-filings: 158 (126 placed by rules)
-[9s] results: 0 filings
-[9s] second opinion: 35 filings
-[21s] management: 7 filings
-[37s] enrichment done
-done in 37s · 158 filings · rules 126 · llm calls 2 (cache hits 42) · tokens 78351/176 · ~$0.0079 · models {"gemini-3.5-flash-lite":2}
-telegram owner: sent 4
-errors (1):
-  screener HDFCBANK: fetch failed
+filings: 156 (125 placed by rules)
+[6s] results: 0 filings
+[6s] second opinion: 33 filings
+[11s] management: 5 filings
+[26s] enrichment done
+done in 26s · 156 filings · rules 125 · llm calls 0 (cache hits 38) · tokens 0/0 · ~$0 · models {}
+telegram owner: sent 0
