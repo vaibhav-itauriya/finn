@@ -1,9 +1,11 @@
-screener: 18/18
+screener: 17/18
 prices: 18/18
-filings: 160 (129 placed by rules)
-[5s] results: 0 filings
-[5s] second opinion: 34 filings
-[9s] management: 6 filings
-[25s] enrichment done
-done in 25s · 160 filings · rules 129 · llm calls 0 (cache hits 40) · tokens 0/0 · ~$0 · models {}
+filings: 161 (130 placed by rules)
+[12s] results: 0 filings
+[12s] second opinion: 34 filings
+[16s] management: 6 filings
+[44s] enrichment done
+done in 44s · 161 filings · rules 130 · llm calls 0 (cache hits 40) · tokens 0/0 · ~$0 · models {}
 telegram owner: sent 0
+errors (1):
+  screener TCS: fetch failed
