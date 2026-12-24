@@ -1,5 +1,5 @@
-run started 2026-12-23T20:35:48.300Z
-ASIANPAINT: 5 calls, ledger 5 rows, thesis ok in 4s 
+run started 2026-12-24T20:35:03.751Z
+ASIANPAINT: 5 calls, ledger 5 rows, thesis ok in 3s 
 KAYNES: 5 calls, ledger 8 rows, thesis ok in 2s 
 DMART: 5 calls, ledger 7 rows, thesis ok in 3s 
 TITAN: 5 calls, ledger 6 rows, thesis ok in 3s 
@@ -7,18 +7,19 @@ RELIANCE: 5 calls, ledger 7 rows, thesis ok in 3s
 HDFCBANK: 5 calls, ledger 6 rows, thesis ok in 3s 
 TCS: 5 calls, ledger 4 rows, thesis ok in 3s 
 BHARTIARTL: 5 calls, ledger 2 rows, thesis ok in 4s 
-LT: 5 calls, ledger 6 rows, thesis ok in 4s 
-ITC: 2 calls, ledger 2 rows, thesis ok in 2s 
-SUNPHARMA: 5 calls, ledger 7 rows, thesis ok in 2s 
-MARUTI: 2 calls, ledger 3 rows, thesis ok in 4s 
-BAJFINANCE: 5 calls, ledger 7 rows, thesis ok in 3s 
-ETERNAL: 5 calls, ledger 8 rows, thesis ok in 2s 
-TRENT: 2 calls, ledger 2 rows, thesis ok in 3s 
+gemini-3.8-flash: 503, waiting 8s
+LT: 5 calls, ledger 6 rows, thesis ok in 357s ledger: This operation was aborted
+ITC: 2 calls, ledger 2 rows, thesis ok in 3s 
+SUNPHARMA: 5 calls, ledger 7 rows, thesis ok in 3s 
+MARUTI: 2 calls, ledger 3 rows, thesis ok in 3s 
+BAJFINANCE: 5 calls, ledger 7 rows, thesis ok in 2s 
+ETERNAL: 5 calls, ledger 8 rows, thesis ok in 1s 
+TRENT: 2 calls, ledger 2 rows, thesis ok in 2s 
 HAL: 5 calls, ledger 1 rows, thesis ok in 2s 
 COALINDIA: 5 calls, ledger 6 rows, thesis ok in 3s 
-DIXON: 5 calls, ledger 6 rows, thesis ok in 4s 
+DIXON: 5 calls, ledger 6 rows, thesis ok in 3s 
 POLYCAB: 5 calls, ledger 6 rows, thesis ok in 3s 
 PERSISTENT: 5 calls, ledger 5 rows, thesis ok in 4s 
 KPITTECH: 5 calls, ledger 8 rows, thesis ok in 2s 
-DEEPAKNTR: 5 calls, ledger 6 rows, thesis ok in 2s 
-llm calls 0, cache hits 145, tokens 0/0, ~$0.0000, {}
+DEEPAKNTR: 5 calls, ledger 6 rows, thesis ok in 1s 
+llm calls 2, cache hits 142, tokens 18130/4290, ~$0.0106, {"gemini-3.5-flash-lite":1,"gemini-3.8-flash":1}
