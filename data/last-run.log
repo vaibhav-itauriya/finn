@@ -1,9 +1,9 @@
 screener: 18/18
 prices: 18/18
-filings: 159 (131 placed by rules)
-[5s] results: 0 filings
-[5s] second opinion: 33 filings
-[12s] management: 7 filings
-[40s] enrichment done
-done in 40s · 159 filings · rules 131 · llm calls 0 (cache hits 40) · tokens 0/0 · ~$0 · models {}
-telegram owner: sent 0
+filings: 162 (134 placed by rules)
+[7s] results: 0 filings
+[7s] second opinion: 33 filings
+[10s] management: 7 filings
+[36s] enrichment done
+done in 36s · 162 filings · rules 134 · llm calls 0 (cache hits 40) · tokens 0/0 · ~$0 · models {}
+telegram owner: sent 5
