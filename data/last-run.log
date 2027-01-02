@@ -1,28 +1,28 @@
 screener: 18/18
 prices: 18/18
-filings: 148 (123 placed by rules)
-[5s] results: 0 filings
-[5s] second opinion: 1 filings
-[5s] management: 0 filings
-[5s] enrichment done
-done in 5s · 148 filings · rules 123 · llm calls 0 (cache hits 1) · tokens 0/0 · ~$0 · models {}
+filings: 145 (120 placed by rules)
+[4s] results: 0 filings
+[4s] second opinion: 1 filings
+[4s] management: 0 filings
+[4s] enrichment done
+done in 4s · 145 filings · rules 120 · llm calls 0 (cache hits 1) · tokens 0/0 · ~$0 · models {}
 telegram owner: sent 0
 errors (18):
-  bse HDFCBANK: HTTP 403 for https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&strPrevDate=20261203&strScrip=500180&strSearch=P&strToDate=20270102&strType=C&subcategory=-1
-  bse RELIANCE: HTTP 403 for https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&strPrevDate=20261203&strScrip=500325&strSearch=P&strToDate=20270102&strType=C&subcategory=-1
-  bse TCS: HTTP 403 for https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&strPrevDate=20261203&strScrip=532540&strSearch=P&strToDate=20270102&strType=C&subcategory=-1
-  bse BHARTIARTL: HTTP 403 for https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&strPrevDate=20261203&strScrip=532454&strSearch=P&strToDate=20270102&strType=C&subcategory=-1
-  bse ITC: HTTP 403 for https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&strPrevDate=20261203&strScrip=500875&strSearch=P&strToDate=20270102&strType=C&subcategory=-1
-  bse LT: HTTP 403 for https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&strPrevDate=20261203&strScrip=500510&strSearch=P&strToDate=20270102&strType=C&subcategory=-1
-  bse MARUTI: HTTP 403 for https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&strPrevDate=20261203&strScrip=532500&strSearch=P&strToDate=20270102&strType=C&subcategory=-1
-  bse SUNPHARMA: HTTP 403 for https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&strPrevDate=20261203&strScrip=524715&strSearch=P&strToDate=20270102&strType=C&subcategory=-1
-  bse BAJFINANCE: HTTP 403 for https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&strPrevDate=20261203&strScrip=500034&strSearch=P&strToDate=20270102&strType=C&subcategory=-1
-  bse TRENT: HTTP 403 for https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&strPrevDate=20261203&strScrip=500251&strSearch=P&strToDate=20270102&strType=C&subcategory=-1
-  bse ETERNAL: HTTP 403 for https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&strPrevDate=20261203&strScrip=543320&strSearch=P&strToDate=20270102&strType=C&subcategory=-1
-  bse HAL: HTTP 403 for https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&strPrevDate=20261203&strScrip=541154&strSearch=P&strToDate=20270102&strType=C&subcategory=-1
-  bse COALINDIA: HTTP 403 for https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&strPrevDate=20261203&strScrip=533278&strSearch=P&strToDate=20270102&strType=C&subcategory=-1
-  bse DIXON: HTTP 403 for https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&strPrevDate=20261203&strScrip=540699&strSearch=P&strToDate=20270102&strType=C&subcategory=-1
-  bse PERSISTENT: HTTP 403 for https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&strPrevDate=20261203&strScrip=533179&strSearch=P&strToDate=20270102&strType=C&subcategory=-1
-  bse POLYCAB: HTTP 403 for https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&strPrevDate=20261203&strScrip=542652&strSearch=P&strToDate=20270102&strType=C&subcategory=-1
-  bse KPITTECH: HTTP 403 for https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&strPrevDate=20261203&strScrip=542651&strSearch=P&strToDate=20270102&strType=C&subcategory=-1
-  bse DEEPAKNTR: HTTP 403 for https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&strPrevDate=20261203&strScrip=506401&strSearch=P&strToDate=20270102&strType=C&subcategory=-1
+  bse TCS: HTTP 403 for https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&strPrevDate=20261204&strScrip=532540&strSearch=P&strToDate=20270103&strType=C&subcategory=-1
+  bse HDFCBANK: HTTP 403 for https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&strPrevDate=20261204&strScrip=500180&strSearch=P&strToDate=20270103&strType=C&subcategory=-1
+  bse RELIANCE: HTTP 403 for https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&strPrevDate=20261204&strScrip=500325&strSearch=P&strToDate=20270103&strType=C&subcategory=-1
+  bse LT: HTTP 403 for https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&strPrevDate=20261204&strScrip=500510&strSearch=P&strToDate=20270103&strType=C&subcategory=-1
+  bse BHARTIARTL: HTTP 403 for https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&strPrevDate=20261204&strScrip=532454&strSearch=P&strToDate=20270103&strType=C&subcategory=-1
+  bse ITC: HTTP 403 for https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&strPrevDate=20261204&strScrip=500875&strSearch=P&strToDate=20270103&strType=C&subcategory=-1
+  bse MARUTI: HTTP 403 for https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&strPrevDate=20261204&strScrip=532500&strSearch=P&strToDate=20270103&strType=C&subcategory=-1
+  bse SUNPHARMA: HTTP 403 for https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&strPrevDate=20261204&strScrip=524715&strSearch=P&strToDate=20270103&strType=C&subcategory=-1
+  bse ETERNAL: HTTP 403 for https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&strPrevDate=20261204&strScrip=543320&strSearch=P&strToDate=20270103&strType=C&subcategory=-1
+  bse BAJFINANCE: HTTP 403 for https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&strPrevDate=20261204&strScrip=500034&strSearch=P&strToDate=20270103&strType=C&subcategory=-1
+  bse TRENT: HTTP 403 for https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&strPrevDate=20261204&strScrip=500251&strSearch=P&strToDate=20270103&strType=C&subcategory=-1
+  bse HAL: HTTP 403 for https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&strPrevDate=20261204&strScrip=541154&strSearch=P&strToDate=20270103&strType=C&subcategory=-1
+  bse DIXON: HTTP 403 for https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&strPrevDate=20261204&strScrip=540699&strSearch=P&strToDate=20270103&strType=C&subcategory=-1
+  bse COALINDIA: HTTP 403 for https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&strPrevDate=20261204&strScrip=533278&strSearch=P&strToDate=20270103&strType=C&subcategory=-1
+  bse POLYCAB: HTTP 403 for https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&strPrevDate=20261204&strScrip=542652&strSearch=P&strToDate=20270103&strType=C&subcategory=-1
+  bse KPITTECH: HTTP 403 for https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&strPrevDate=20261204&strScrip=542651&strSearch=P&strToDate=20270103&strType=C&subcategory=-1
+  bse DEEPAKNTR: HTTP 403 for https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&strPrevDate=20261204&strScrip=506401&strSearch=P&strToDate=20270103&strType=C&subcategory=-1
+  bse PERSISTENT: HTTP 403 for https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&strPrevDate=20261204&strScrip=533179&strSearch=P&strToDate=20270103&strType=C&subcategory=-1
